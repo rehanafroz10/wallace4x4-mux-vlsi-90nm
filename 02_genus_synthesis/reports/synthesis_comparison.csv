@@ -1,0 +1,7 @@
+design,mode,gate_count,area_um2,delay_ps,slack_ps,leakage_uw,dynamic_uw,total_power_uw,pdp_fj,edp_fj_ns
+wallace4x4_conv,preserved,64,320.926,753.0,3247.0,1.4827,28.1648,29.6475,22.3246,16.8104
+wallace4x4_mux,preserved,56,320.926,1093.0,2907.0,1.9888,35.158,37.1468,40.6015,44.3774
+wallace4x4_dadda,preserved,56,320.926,1093.0,2907.0,1.9883,34.5512,36.5396,39.9378,43.652
+wallace4x4_conv,unconstrained,28,278.539,870.0,3130.0,1.205,18.1307,19.3356,16.822,14.6351
+wallace4x4_mux,unconstrained,49,284.594,1110.0,2890.0,1.376,26.4981,27.8741,30.9403,34.3437
+wallace4x4_dadda,unconstrained,58,284.594,1179.0,2821.0,1.3665,29.3268,30.6934,36.1875,42.6651

@@ -1,0 +1,84 @@
+xrun(64): 22.09-s003: (c) Copyright 1995-2022 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	22.09-s003: Started on Nov 26, 2026 at 16:11:48 IST
+xrun
+	-clean
+	-access +rwc
+	-vcd
+	-timescale 1ns/1ps
+	rtl/half_adder.v
+	rtl/full_adder_conv.v
+	rtl/full_adder_mux.v
+	rtl/wallace4x4_conv.v
+	rtl/wallace4x4_mux.v
+	rtl/wallace4x4_dadda.v
+	tb/tb_wallace4x4.v
+	-l results/rtl_sim.log
+xrun: *N,CLEAN: Removing existing directory ./xcelium.d.
+file: rtl/half_adder.v
+	module worklib.half_adder:v
+		errors: 0, warnings: 0
+file: rtl/full_adder_conv.v
+	module worklib.full_adder_conv:v
+		errors: 0, warnings: 0
+file: rtl/full_adder_mux.v
+	module worklib.mux2_1:v
+		errors: 0, warnings: 0
+	module worklib.full_adder_mux:v
+		errors: 0, warnings: 0
+file: rtl/wallace4x4_conv.v
+	module worklib.wallace4x4_conv:v
+		errors: 0, warnings: 0
+file: rtl/wallace4x4_mux.v
+	module worklib.wallace4x4_mux:v
+		errors: 0, warnings: 0
+file: rtl/wallace4x4_dadda.v
+	module worklib.wallace4x4_dadda:v
+		errors: 0, warnings: 0
+file: tb/tb_wallace4x4.v
+	module worklib.tb_wallace4x4:v
+		errors: 0, warnings: 0
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		tb_wallace4x4
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.mux2_1:v <0x00535c00>
+			streams:   0, words:     0
+		worklib.tb_wallace4x4:v <0x4c954a7e>
+			streams:   6, words: 20040
+		worklib.wallace4x4_conv:v <0x73e7e8ef>
+			streams:   1, words:   108
+		worklib.wallace4x4_mux:v <0x3b5c1d13>
+			streams:   1, words:   108
+		worklib.wallace4x4_dadda:v <0x433db9f6>
+			streams:   1, words:   108
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                76       8
+		Primitives:            151       4
+		Registers:              18      18
+		Scalar wires:           47       -
+		Expanded wires:         24       6
+		Initial blocks:          1       1
+		Cont. assignments:       3       8
+		Pseudo assignments:      5       5
+		Simulation timescale:  1ps
+	Writing initial simulation snapshot: worklib.tb_wallace4x4:v
+Loading snapshot worklib.tb_wallace4x4:v .................... Done
+xcelium> source /home/install/XCELIUM2209/tools/xcelium/files/xmsimrc
+xcelium> run
+============================================================
+RTL EXHAUSTIVE SIMULATION SUMMARY (256 vectors)
+  Full Adders (8 vectors) : PASS=8, FAIL=0
+  wallace4x4_conv         : PASS=256, FAIL=0
+  wallace4x4_mux          : PASS=256, FAIL=0
+  wallace4x4_dadda        : PASS=256, FAIL=0
+============================================================
+OVERALL STATUS: ALL TESTS PASSED (100%)
+Simulation complete via $finish(1) at time 2600 NS + 0
+./tb/tb_wallace4x4.v:103         $finish;
+xcelium> exit
+TOOL:	xrun(64)	22.09-s003: Exiting on Nov 26, 2026 at 16:11:50 IST  (total: 00:00:02)

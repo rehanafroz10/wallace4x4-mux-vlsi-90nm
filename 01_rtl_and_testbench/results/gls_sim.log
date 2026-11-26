@@ -1,0 +1,48 @@
+=== GLS wallace4x4_conv (preserved) ===
+	+define+SDF_FILE="/home/vlsi20/wallace4x4_project/synthesis/out/wallace4x4_conv_preserved.sdf"
+	Reading SDF file from location "/home/vlsi20/wallace4x4_project/synthesis/out/wallace4x4_conv_preserved.sdf"
+	Writing compiled SDF file to "wallace4x4_conv_preserved.sdf.X".
+	Annotating SDF timing data:
+		Compiled SDF file:     wallace4x4_conv_preserved.sdf.X
+	SDF statistics: 
+GLS RESULT: PASS=256 FAIL=0
+=== GLS wallace4x4_mux (preserved) ===
+	+define+SDF_FILE="/home/vlsi20/wallace4x4_project/synthesis/out/wallace4x4_mux_preserved.sdf"
+	Reading SDF file from location "/home/vlsi20/wallace4x4_project/synthesis/out/wallace4x4_mux_preserved.sdf"
+	Writing compiled SDF file to "wallace4x4_mux_preserved.sdf.X".
+	Annotating SDF timing data:
+		Compiled SDF file:     wallace4x4_mux_preserved.sdf.X
+	SDF statistics: 
+GLS RESULT: PASS=256 FAIL=0
+=== GLS wallace4x4_dadda (preserved) ===
+	+define+SDF_FILE="/home/vlsi20/wallace4x4_project/synthesis/out/wallace4x4_dadda_preserved.sdf"
+	Reading SDF file from location "/home/vlsi20/wallace4x4_project/synthesis/out/wallace4x4_dadda_preserved.sdf"
+	Writing compiled SDF file to "wallace4x4_dadda_preserved.sdf.X".
+	Annotating SDF timing data:
+		Compiled SDF file:     wallace4x4_dadda_preserved.sdf.X
+	SDF statistics: 
+GLS RESULT: PASS=256 FAIL=0
+=== GLS wallace4x4_conv (unconstrained) ===
+	+define+SDF_FILE="/home/vlsi20/wallace4x4_project/synthesis/out/wallace4x4_conv_unconstrained.sdf"
+	Reading SDF file from location "/home/vlsi20/wallace4x4_project/synthesis/out/wallace4x4_conv_unconstrained.sdf"
+	Writing compiled SDF file to "wallace4x4_conv_unconstrained.sdf.X".
+	Annotating SDF timing data:
+		Compiled SDF file:     wallace4x4_conv_unconstrained.sdf.X
+	SDF statistics: 
+GLS RESULT: PASS=256 FAIL=0
+=== GLS wallace4x4_mux (unconstrained) ===
+	+define+SDF_FILE="/home/vlsi20/wallace4x4_project/synthesis/out/wallace4x4_mux_unconstrained.sdf"
+	Reading SDF file from location "/home/vlsi20/wallace4x4_project/synthesis/out/wallace4x4_mux_unconstrained.sdf"
+	Writing compiled SDF file to "wallace4x4_mux_unconstrained.sdf.X".
+	Annotating SDF timing data:
+		Compiled SDF file:     wallace4x4_mux_unconstrained.sdf.X
+	SDF statistics: 
+GLS RESULT: PASS=256 FAIL=0
+=== GLS wallace4x4_dadda (unconstrained) ===
+	+define+SDF_FILE="/home/vlsi20/wallace4x4_project/synthesis/out/wallace4x4_dadda_unconstrained.sdf"
+	Reading SDF file from location "/home/vlsi20/wallace4x4_project/synthesis/out/wallace4x4_dadda_unconstrained.sdf"
+	Writing compiled SDF file to "wallace4x4_dadda_unconstrained.sdf.X".
+	Annotating SDF timing data:
+		Compiled SDF file:     wallace4x4_dadda_unconstrained.sdf.X
+	SDF statistics: 
+GLS RESULT: PASS=256 FAIL=0

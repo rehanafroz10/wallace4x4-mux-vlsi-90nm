@@ -1,0 +1,31 @@
+    Hinst Name        Module Name          Inst Count           Total Area
+-----------------------------------------------------------------------
+wallace4x4_mux                                     56              320.926
+ u_fa_1_2             full_adder_mux                4               25.735
+  u_fa_1_2/u_mux_cout mux2_1_15_25                  1                6.812
+  u_fa_1_2/u_mux_sum  mux2_1                        1                8.326
+ u_fa_1_3             full_adder_mux_14             4               25.735
+  u_fa_1_3/u_mux_cout mux2_1_15_26                  1                6.812
+  u_fa_1_3/u_mux_sum  mux2_1_24                     1                8.326
+ u_fa_1_4             full_adder_mux_13             4               25.735
+  u_fa_1_4/u_mux_cout mux2_1_15_27                  1                6.812
+  u_fa_1_4/u_mux_sum  mux2_1_23                     1                8.326
+ u_fa_2_3             full_adder_mux_12             4               25.735
+  u_fa_2_3/u_mux_cout mux2_1_15_28                  1                6.812
+  u_fa_2_3/u_mux_sum  mux2_1_22                     1                8.326
+ u_fa_2_5             full_adder_mux_11             4               25.735
+  u_fa_2_5/u_mux_cout mux2_1_15_29                  1                6.812
+  u_fa_2_5/u_mux_sum  mux2_1_21                     1                8.326
+ u_fa_3_4             full_adder_mux_10             4               25.735
+  u_fa_3_4/u_mux_cout mux2_1_15_30                  1                6.812
+  u_fa_3_4/u_mux_sum  mux2_1_20                     1                8.326
+ u_fa_3_5             full_adder_mux_9              4               25.735
+  u_fa_3_5/u_mux_cout mux2_1_15_31                  1                6.812
+  u_fa_3_5/u_mux_sum  mux2_1_19                     1                8.326
+ u_fa_3_6             full_adder_mux_8              4               25.735
+  u_fa_3_6/u_mux_cout mux2_1_15                     1                6.812
+  u_fa_3_6/u_mux_sum  mux2_1_18                     1                8.326
+ u_ha_1_1             half_adder                    2               10.597
+ u_ha_2_2             half_adder_17                 2               10.597
+ u_ha_2_4             half_adder_16                 2               10.597
+ u_ha_3_3             half_adder_15                 2               10.597
