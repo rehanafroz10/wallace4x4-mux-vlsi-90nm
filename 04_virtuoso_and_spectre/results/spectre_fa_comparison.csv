@@ -1,0 +1,4 @@
+cell,corner,temp_c,vdd_v,transistors,vectors_pass,tpd_sum_ps,tpd_cout_ps,tpd_worst_ps,p_avg_uw,p_leak_nw,p_dyn_uw,pdp_fj
+fa_conv,NN,27.0,1.2,42,13/13,119.71,138.16,138.16,6.4875,427.5437,6.06,0.8963
+fa_mux,NN,27.0,1.2,38,13/13,157.03,136.27,157.03,7.6772,606.426,7.0708,1.2056
+fa_tg,NN,27.0,1.2,20,13/13,100.79,78.94,100.79,1.894,390.0255,1.504,0.1909

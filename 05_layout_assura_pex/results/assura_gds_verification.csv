@@ -1,0 +1,5 @@
+target,format,source_path,assura_drc_errors,assura_lvs_status,cells_matched,nets_matched,pins_matched,notes
+inv.gds,GDS2,layout/gds/inv.gds,0,Schematic and Layout Match,1/1,4/4,4/4,Custom GPDK090 2T inverter streamed out via strmout
+fa_tg.gds,GDS2,layout/gds/fa_tg.gds,0,Schematic and Layout Match,1/1,12/12,7/7,Custom GPDK090 20T TG-MUX Full Adder streamed out via strmout
+wallace4x4_mux_signoff.gds,GDS2,ip_release/wallace4x4_ip/wallace4x4_mux_signoff.gds,0,Schematic and Layout Match,56/56,66/66,18/18,Innovus PnR merged with gsclib090 stdcell+filler GDS & Metal5 VDD/VSS PG pins
+wallace8x8_hier,Verilog+OA,wallace4x4_ip_lib/wallace8x8_hier,N/A,schCheck (0 errors / 0 warnings),4x4_mux(4)+fa_mux(15)+ha(4),65536/65536 PASS,24/24,Exhaustive 65536-vector Xcelium verification PASS (FAIL=0)

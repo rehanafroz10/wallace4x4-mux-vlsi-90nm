@@ -1,0 +1,5 @@
+cell,mode,rc_parasitics,vectors_pass,tpd_worst_ps,p_avg_uw,p_leak_nw,pdp_fj
+inv,pre,"0R, 0C",4/4,44.7,1.3361,64.2539,0.0597
+inv,postlayout_pex,"14R, 44C",4/4,45.77,1.3567,64.2528,0.0621
+fa_tg,prelayout_sch,"0R, 0C",13/13,100.79,1.894,390.0255,0.1909
+fa_tg,postlayout_pex,"164R, 656C",13/13,179.42,3.3234,390.0148,0.5963

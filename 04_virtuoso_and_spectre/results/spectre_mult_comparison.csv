@@ -1,0 +1,4 @@
+cell,corner,temp_c,vdd_v,transistors,vectors_pass,tpd_worst_ps,p_avg_uw,p_leak_nw,p_dyn_uw,pdp_fj,edp_fj_ns
+wallace4x4_conv,NN,27.0,1.2,504,256/256,364.74,50.2998,4124.5998,46.1752,18.3466,6.6918
+wallace4x4_mux,NN,27.0,1.2,472,256/256,409.92,58.2026,5556.0371,52.6465,23.8586,9.7802
+wallace4x4_tg,NN,27.0,1.2,328,256/256,333.17,32.9826,3829.9418,29.1526,10.9888,3.6611

@@ -1,0 +1,17 @@
+# Python / OS / Editor
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*~
+*.swp
+
+# Cadence Lock / Temporary Files
+*.cdslck
+*.logv*
+.cadence/
+*.cmd*
+raw_psf*/
+*.shm/
+xcelium.d/
+fv/
